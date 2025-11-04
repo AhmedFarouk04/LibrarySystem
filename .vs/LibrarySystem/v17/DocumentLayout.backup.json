@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\LibrarySystem project\\LibrarySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\bookreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\bookreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\fineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\fineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\ifineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\ifineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\iborrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\iborrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\interfaces\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:interfaces\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|d:\\project\\librarysystem project\\librarysystem\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{798601C8-6F29-4424-BF50-3C755EF6072E}|LibrarySystem.csproj|solutionrelative:enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Services\\NotificationService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\NotificationService.cs*",
+              "RelativeToolTip": "Services\\NotificationService.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:53:14.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Services\\ReportService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\ReportService.cs*",
+              "RelativeToolTip": "Services\\ReportService.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:29:14.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReportService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IReportService.cs*",
+              "RelativeToolTip": "Interfaces\\IReportService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:28:48.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "Services\\ReviewService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\ReviewService.cs*",
+              "RelativeToolTip": "Services\\ReviewService.cs*",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwCwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:23:49.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IReviewService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReviewService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IReviewService.cs*",
+              "RelativeToolTip": "Interfaces\\IReviewService.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:22:32.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookReview.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\BookReview.cs",
+              "RelativeDocumentMoniker": "Entities\\BookReview.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\BookReview.cs*",
+              "RelativeToolTip": "Entities\\BookReview.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:22:04.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RecommendationService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\RecommendationService.cs",
+              "RelativeDocumentMoniker": "Services\\RecommendationService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\RecommendationService.cs*",
+              "RelativeToolTip": "Services\\RecommendationService.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:14:27.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRecommendationService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IRecommendationService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IRecommendationService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IRecommendationService.cs*",
+              "RelativeToolTip": "Interfaces\\IRecommendationService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:13:55.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "Services\\ReservationService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\ReservationService.cs*",
+              "RelativeToolTip": "Services\\ReservationService.cs*",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswEYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:59:38.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IReservationService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IReservationService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReservationService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IReservationService.cs*",
+              "RelativeToolTip": "Interfaces\\IReservationService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:58:37.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "Entities\\Reservation.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Reservation.cs*",
+              "RelativeToolTip": "Entities\\Reservation.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:55:23.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FineService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\FineService.cs",
+              "RelativeDocumentMoniker": "Services\\FineService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\FineService.cs*",
+              "RelativeToolTip": "Services\\FineService.cs*",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wBIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:50:24.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IFineService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IFineService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IFineService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IFineService.cs*",
+              "RelativeToolTip": "Interfaces\\IFineService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:49:16.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\CategoryService.cs*",
+              "RelativeToolTip": "Services\\CategoryService.cs*",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:30:47.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BorrowService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\BorrowService.cs",
+              "RelativeDocumentMoniker": "Services\\BorrowService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\BorrowService.cs*",
+              "RelativeToolTip": "Services\\BorrowService.cs*",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAYwGgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:29:54.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICategoryService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\ICategoryService.cs*",
+              "RelativeToolTip": "Interfaces\\ICategoryService.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:28:48.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IBorrowService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IBorrowService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IBorrowService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IBorrowService.cs*",
+              "RelativeToolTip": "Interfaces\\IBorrowService.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:49:40.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\MemberService.cs",
+              "RelativeDocumentMoniker": "Services\\MemberService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\MemberService.cs",
+              "RelativeToolTip": "Services\\MemberService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:37:28.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IMemberService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMemberService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IMemberService.cs*",
+              "RelativeToolTip": "Interfaces\\IMemberService.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:36:22.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "Services\\BookService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Services\\BookService.cs*",
+              "RelativeToolTip": "Services\\BookService.cs*",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAewDUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:28:43.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IBookService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IBookService.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Interfaces\\IBookService.cs*",
+              "RelativeToolTip": "Interfaces\\IBookService.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:24:34.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Entities\\Category.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Category.cs*",
+              "RelativeToolTip": "Entities\\Category.cs*",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAzwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:45:58.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "Enums\\UserRole.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Enums\\UserRole.cs*",
+              "RelativeToolTip": "Enums\\UserRole.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:09:50.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "Entities\\BorrowRecord.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\BorrowRecord.cs*",
+              "RelativeToolTip": "Entities\\BorrowRecord.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:03:25.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Library.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Library.cs",
+              "RelativeDocumentMoniker": "Entities\\Library.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Library.cs*",
+              "RelativeToolTip": "Entities\\Library.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:46:17.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Member.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Member.cs",
+              "RelativeDocumentMoniker": "Entities\\Member.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Member.cs*",
+              "RelativeToolTip": "Entities\\Member.cs*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:17:29.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "Entities\\Book.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Entities\\Book.cs*",
+              "RelativeToolTip": "Entities\\Book.cs*",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:10:40.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\LibrarySystem project\\LibrarySystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\project\\LibrarySystem project\\LibrarySystem\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:07:45.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
